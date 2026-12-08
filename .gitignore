@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+# NOTE: examples/shop.rl is intentionally committed — it is the persistent
+# Relate store judges can inspect and query without rebuilding.
